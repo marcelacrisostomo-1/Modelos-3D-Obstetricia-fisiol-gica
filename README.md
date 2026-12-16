@@ -1,5 +1,5 @@
-1.	https://www.tinkercad.com/things/1Dcab1ph2ca-stunning-borwo/edit?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=cWW0qwVbdGrGxo1fB2QK1X2LNQSQNpEs03ifvB0YYnM 
-2.	https://www.tinkercad.com/things/6HEGxWzmL6j/edit?returnTo=%2Fdashboard&sharecode=PoalpCkZGYYRcgMDtc9iuj_0XKQSdpYe_PMBHKPCT9s 
+Dilatación de cuello uterino en parto  1.	https://www.tinkercad.com/things/1Dcab1ph2ca-stunning-borwo/edit?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=cWW0qwVbdGrGxo1fB2QK1X2LNQSQNpEs03ifvB0YYnM 
+Dilatación de cuello uterino en parto 2.	https://www.tinkercad.com/things/6HEGxWzmL6j/edit?returnTo=%2Fdashboard&sharecode=PoalpCkZGYYRcgMDtc9iuj_0XKQSdpYe_PMBHKPCT9s 
 3.	https://www.tinkercad.com/things/kLtNEJ5HcGN-grand-inari
 4.	https://www.tinkercad.com/things/8nHOvY61aoE-grupo-3-pelvis-ginecoide/edit?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=eIeLbIgNCOXS4fiYl9wb9e1yJmciU8z3W8A83Q_kR3w
 5.	https://www.tinkercad.com/things/dUkBqnzxpUP/edit?returnTo=%2Fdashboard%2Fdesigns%2F3d&sharecode=F8iL9oMVGvxBL4ZoUsyp685Aiyg-qxD2r2H7P2Taz38
